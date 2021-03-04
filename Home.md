@@ -1,0 +1,5 @@
+## Accueil 
+
+Bienvenue sur le wiki de **Guide me**, une application web regroupant les activités (loisirs, restaurant, sport, culture, ...) à faire dans une région. Cette application est développé avec le Framework Django et réalisé dans le cadre du cours développement web de la HE-Arc.
+
+#### Table des matières : 
