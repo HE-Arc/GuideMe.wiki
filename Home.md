@@ -6,3 +6,4 @@ Bienvenue sur le wiki de **Guide Me**, une application web regroupant les activi
 * [Cahier des charges](https://github.com/HE-Arc/GuideMe/wiki/Cahier-des-charges)
 * [Maquettes](https://github.com/HE-Arc/GuideMe/wiki/Maquettes)
 * [Schema BDD](https://github.com/HE-Arc/GuideMe/wiki/Schema-BDD)
+* [Routes](https://github.com/HE-Arc/GuideMe/wiki/Routes)
