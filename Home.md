@@ -4,3 +4,4 @@ Bienvenue sur le wiki de **Guide Me**, une application web regroupant les activi
 
 #### Table des matières : 
 * [Cahier des charges](https://github.com/HE-Arc/GuideMe/wiki/Cahier-des-charges)
+* [Maquettes](https://github.com/HE-Arc/GuideMe/wiki/Maquettes)
